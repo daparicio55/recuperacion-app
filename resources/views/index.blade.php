@@ -1,49 +1,34 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    @fonts
-    @vite(['resources/css/app.css','resources/js/app.js'])
-</head>
-<body>
-    <header class="bg-sky-950 flex justify-between py-3 px-2">
-        <div class="flex space-x-2"><!--LOGO-->
-            <div>
-                <div class="bg-sky-600 text-white rounded-full px-2 py-4">
-                    <i class="fa-solid fa-graduation-cap fa-2xl"></i>
+@extends('layouts.main')
+@section('content')
+    <div class="max-w-7xl mx-auto bg-white rounded-md shadow-2xl p-3 space-y-2">
+        <h2 class="p-2 bg-sky-600 rounded-lg text-white text-xl">Inicio</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div class="flex space-x-3">
+                <div class="flex items-center justify-center">
+                    <i class="fa fa-users fa-2xl"></i>
+                </div>
+                <div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestias debitis autem deserunt
+                        consequuntur mollitia, cumque, doloribus placeat eligendi libero ut, enim dolores quibusdam saepe
+                        maiores! Voluptatibus soluta incidunt dicta maxime.</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestias debitis autem deserunt
+                        consequuntur mollitia, cumque, doloribus placeat eligendi libero ut, enim dolores quibusdam saepe
+                        maiores! Voluptatibus soluta incidunt dicta maxime.</p>
                 </div>
             </div>
-            <div class="flex flex-col text-white">
-                <h2 class="text-2xl">SIAD</h2>
-                <span class="text-xs">Sistema de Administración</span>
-            </div>
-        </div>
-        <div class="flex justify-center items-center"><!--MENU-->
-            <ul class="flex space-x-2 text-white">
-                <li><a href="#" class="hover:bg-sky-600 px-3 py-2 rounded-lg"><i class="fa fa-home"></i>Inicio</a></li>
-                <li><a href="#" class="hover:bg-sky-600 px-3 py-2 rounded-lg"><i class="fa-solid fa-layer-group"></i>Categorias</a></li>
-                <li><a href="#" class="hover:bg-sky-600 px-3 py-2 rounded-lg"><i class="fa-brands fa-buromobelexperte"></i>Marcas</a></li>
-            </ul>
-        </div>
-        <div class="flex space-x-2 items-center border-l px-2 border-l-white"><!--USUARIO-->
-            <div>
-                <div class="bg-white rounded-full px-1 py-1">
-                    <i class="fa-solid fa-user fa-lg"></i>
+            <div class="flex space-x-3">
+                <div class="flex items-center justify-center">
+                    <i class="fa fa-book fa-2xl"></i>
+                </div>
+                <div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestias debitis autem deserunt
+                        consequuntur mollitia, cumque, doloribus placeat eligendi libero ut, enim dolores quibusdam saepe
+                        maiores! Voluptatibus soluta incidunt dicta maxime.</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestias debitis autem deserunt
+                        consequuntur mollitia, cumque, doloribus placeat eligendi libero ut, enim dolores quibusdam saepe
+                        maiores! Voluptatibus soluta incidunt dicta maxime.</p>
                 </div>
             </div>
-            <div class="flex flex-col text-white">
-                <h3 class="text-sm">Davis Aparicio</h3>
-                <span class="text-xs">Administrador</span>
-            </div>
-            <div class="text-white">
-                <i class="fa-solid fa-chevron-down fa-xs"></i>
-            </div>
         </div>
-    </header>
-    <main>
-
-    </main>
-</body>
-</html>
+    </div>
+@endsection
