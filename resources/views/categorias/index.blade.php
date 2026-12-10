@@ -39,7 +39,7 @@
                                 </a>
                                 <div x-data="{ modalDelete: false }">
                                     <div x-show="modalDelete" class="fixed inset-0 bg-gray-500/50 z-999 border-2 flex items-center justify-center"><!-- modal delete -->
-                                        <div class="bg-white min-w-sm max-w-sm rounded-t-xl" x-on:click.away="modalDelete = false">
+                                        <div class="bg-white min-w-sm max-w-sm rounded-t-xl" x-on:click.away="modalDelete = false" x-show="modalDelete" x-transition>
                                             <h1 class="bg-red-900 text-white px-2 py-1 rounded-t-xl">
                                                 <i class="fa-solid fa-circle-question"></i> Confirmar acción
                                             </h1>
