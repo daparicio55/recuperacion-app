@@ -8,4 +8,7 @@
     <li><a href="#" class="hover:bg-sky-600 px-3 py-2 rounded-lg">
         <i class="fa-brands fa-buromobelexperte mr-1"></i>Marcas</a>
     </li>
+    <li><a href="{{ route('etiquetas.index') }}" class="hover:bg-sky-600 px-3 py-2 rounded-lg">
+        <i class="fa-brands fa-font-awesome"></i></i>Etiquetas</a>
+    </li>
 </ul>
